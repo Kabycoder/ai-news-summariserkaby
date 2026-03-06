@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+transformers>=4.35.0
+torch>=2.0.0
+sentencepiece
+requests
+beautifulsoup4
+python-multipart
+protobuf
+accelerate
